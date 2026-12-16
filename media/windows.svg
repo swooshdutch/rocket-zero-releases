@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="66" viewBox="0 0 420 66" role="img" aria-label="Download free for Windows x64, 1.16 GB">
+  <title>Download free for Windows x64 · 1.16 GB</title>
+  <defs>
+    <linearGradient id="t" x2="95%" y2="20%"><stop stop-color="#ff762e"/><stop offset="1" stop-color="#ff532a"/></linearGradient>
+  </defs>
+  <path d="M22 2H402L381 64H1Z" fill="url(#t)"/>
+  <path d="M406 2H413L392 64H385ZM417 2H420L399 64H396Z" fill="#ff6533"/>
+  <g fill="#0b1019">
+    <path d="M47 13h8v17h10L51 44 37 30h10ZM35 43h5v5h22v-5h5v10H35Z"/>
+    <text x="84" y="31" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="bold" font-style="italic" letter-spacing="0.9">DOWNLOAD FREE</text>
+    <text x="85" y="51" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="13" letter-spacing="1.55">WINDOWS x64     ·     1.16 GB</text>
+    <path d="M347 20h8l10 13-10 13h-8l10-13ZM335 20h7l10 13-10 13h-7l10-13Z"/>
+  </g>
+</svg>
